@@ -1,4 +1,7 @@
 {
+  "title": "Sanitation Facility Management in Abidjan, Cote d'Ivoire, 2018",
+  "description": "<p>This data package contains household survey data collected from two low-income areas of Abidjan, Cote d'Ivoire. The survey was focusing on practices related to the management of sanitation facilities, specifically, latrines and tanks.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/saniabidjan/\">https://openwashdata.github.io/saniabidjan/<\/a><\/p>",
+  "upload_type": "dataset",
   "creators": [
     {
       "name": "Zié Zoumana Coulibaly, Phaniwa",
@@ -10,22 +13,29 @@
     {
       "name": "Zhong, Mian",
       "orcid": "0009-0009-4546-7214"
+    },
+    {
+      "name": "Schöbitz, Lars",
+      "orcid": "0000-0003-2196-5015"
     }
   ],
-
-  "upload_type": "dataset",
-
-  "notes": "Visit the website of this dataset for instructions how to use it:\n    https://openwashdata.github.io/saniabidjan/",
-
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "sanitation", "latrines", "septic tanks", "faecal sludge emptying", "household survey", "Abidjan", "Cote d'Ivoire"],
+  "version": "0.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
   "related_identifiers": [
     {
-    "identifier": "https://openwashdata.github.io/saniabidjan/",
-    "relation": "isCompiledBy",
-    "resource_type": "dataset"
-  }
-  ],
-
-  "communities": [
-    {"identifier": "openwashdata"}
-    ]
+      "identifier": "https://github.com/openwashdata/saniabidjan",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/saniabidjan/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
 }
