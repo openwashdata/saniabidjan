@@ -30,6 +30,6 @@ Zié Zoumana Coulibaly P, Dongo K, Zhong M, Schöbitz L (2024).
       doi = {10.5281/zenodo.13134219},
       url = {https://openwashdata.github.io/saniabidjan/},
       abstract = {This data package contains household survey data collected from two low-income areas of Abidjan, Cote d'Ivoire. The survey was focusing on practices related to the management of sanitation facilities, specifically, latrines and tanks.},
-      keywords = {open data,washdata,sanitation,latrines,septic tanks,faecal sludge emptying,household survey,Abidjan,Cote d'Ivoire},
+      keywords = {open data,washdata,sanitation,latrines,septic tanks,faecal sludge emptying,household survey,Abidjan,Cote d'Ivoire,abidjan,cote-d-ivoire,household-surveys,open-data,openwashdata,r,wash,water-management},
       version = {0.0.1},
     }
